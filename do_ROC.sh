@@ -1,0 +1,26 @@
+cd /eos/user/f/flarover/HSCP_2025/HSCPanalysis/CMSSW_15_0_10/src/L1ScoutingAnalysisRDataFrame/NtupleAnalyzer/scripts
+
+#./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_1000.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_1000.root HSCP_1000 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_1500.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_1500.root HSCP_1500 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_2000.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_2000.root HSCP_2000 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_2500.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_2500.root HSCP_2500 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_3000.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_3000.root HSCP_3000 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_3500.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_3500.root HSCP_3500 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_4000.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_4000.root HSCP_4000 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_4500.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_4500.root HSCP_4500 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_5000.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_5000.root HSCP_5000 
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_5500.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_5500.root HSCP_5500
+./ModROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/SlowHSCP_Sim/SkimIterativeChain/HSCP_tauPrime_6000.root /eos/user/f/flarover/DATA/AnalysisHSCP/modKBMTF/modROC/SIM/HSCP_tauPrime_6000.root HSCP_6000 
+
+
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_1000.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_1000.root HSCP_1000 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_1500.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_1500.root HSCP_1500 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_2000.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_2000.root HSCP_2000 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_2500.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_2500.root HSCP_2500 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_3000.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_3000.root HSCP_3000 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_3500.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_3500.root HSCP_3500 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_4000.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_4000.root HSCP_4000 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_4500.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_4500.root HSCP_4500 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_5000.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_5000.root HSCP_5000 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_5500.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_5500.root HSCP_5500 SR 
+# ./ROC_SlowAnalysis_classification.exe /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/SlowHSCP_Sim/Skimming/HSCP_tauPrime_6000.root /eos/user/f/flarover/DATA/AnalysisHSCP/reKBMTF/temp/HSCP_tauPrime_6000.root HSCP_6000 SR 

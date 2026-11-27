@@ -1,0 +1,17 @@
+*.root
+*.pdf
+*.png
+*.log
+*.o
+*.so
+*.d
+*.pcm
+__pycache__/
+.ipynb_checkpoints/
+core.*
+logs/
+*.out
+*.err
+.sys.v#*
+
+*.sub
